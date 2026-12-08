@@ -1,0 +1,130 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clara Linden — Books</title>
+<meta name="description" content="Warm, slow-burn second-chance romance by Clara Linden: a lighthouse in Maine and a snowed-in mountain pass.">
+<style>
+  :root{
+    --bg:#f8f2e6; --bg2:#efe4d0; --ink:#1e2a38; --muted:#6b6458;
+    --card:#fffaf1; --line:#e4d6bd; --gold:#b0813e; --gold-ink:#fff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#141c26; --bg2:#1c2735; --ink:#f3ebdd; --muted:#a9a192;
+      --card:#1b2531; --line:#2d3a4b; --gold:#d3a65f; --gold-ink:#1e2a38;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; color:var(--ink);
+    background:radial-gradient(1000px 520px at 50% -12%, var(--bg2), transparent 65%), var(--bg);
+    font:18px/1.65 Georgia,"Iowan Old Style","Palatino Linotype",serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:960px; margin:0 auto; padding:64px 18px 48px}
+  .serif{font-family:"Cormorant Garamond",Garamond,Georgia,serif}
+
+  header{text-align:center; margin:0 0 56px}
+  header img{width:96px; height:96px; border-radius:50%; display:block; margin:0 auto 18px;
+             box-shadow:0 10px 24px rgba(0,0,0,.18)}
+  h1{font-size:clamp(44px,9vw,72px); font-weight:500; letter-spacing:.08em; margin:0; line-height:1.05; text-transform:uppercase}
+  .tag{color:var(--muted); font-style:italic; font-size:clamp(18px,2.6vw,21px); margin:12px auto 0; max-width:34ch}
+
+  .book{
+    display:grid; grid-template-columns:240px 1fr; gap:36px; align-items:center;
+    background:var(--card); border:1px solid var(--line); border-radius:20px;
+    padding:30px; margin:0 0 28px;
+  }
+  .book img{width:100%; height:auto; border-radius:6px; box-shadow:0 16px 32px rgba(0,0,0,.25)}
+  .series{margin:0 0 4px; color:var(--gold); font-size:14px; letter-spacing:.14em; text-transform:uppercase}
+  .book h2{font-size:clamp(28px,4vw,36px); font-weight:600; margin:0 0 10px; line-height:1.15}
+  .hook{font-style:italic; margin:0 0 12px}
+  .book p{margin:0 0 12px}
+  .tropes{color:var(--muted); font-size:15px}
+  .buy{display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 0}
+  .buy a{
+    text-decoration:none; color:var(--ink); border:1px solid var(--line); border-radius:999px;
+    padding:10px 20px; font-size:16px; font-family:system-ui,"Segoe UI",sans-serif; font-weight:600;
+    transition:transform .15s ease, border-color .15s ease;
+  }
+  .buy a:hover{transform:translateY(-2px); border-color:var(--gold)}
+  .buy a.main{background:var(--gold); border-color:var(--gold); color:var(--gold-ink)}
+  @media (max-width:680px){
+    .book{grid-template-columns:1fr; text-align:center; padding:24px}
+    .book img{max-width:220px; margin:0 auto}
+    .buy{justify-content:center}
+  }
+
+  .follow{text-align:center; margin:44px 0 0}
+  .follow a{color:var(--ink); margin:0 12px; font-family:system-ui,"Segoe UI",sans-serif; font-size:16px}
+  footer{margin:48px 0 0; text-align:center; color:var(--muted); font-size:14px; font-family:system-ui,"Segoe UI",sans-serif}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <img src="lighthouse.jpg" alt="">
+      <h1 class="serif">Clara Linden</h1>
+      <p class="tag">Slow-burn second chances, small towns, and the people who come back.</p>
+    </header>
+
+    <article class="book">
+      <img src="winter-post.jpg" alt="Cover of The Winter Post at Kestrel Pass" loading="lazy">
+      <div>
+        <p class="series">Kestrel Pass</p>
+        <h2 class="serif">The Winter Post at Kestrel Pass</h2>
+        <p class="hook">Nine lamps. Eighty-four days. Three hundred answered letters.</p>
+        <p>Jo Brannick keeps the snow-lamps burning on a mountain pass. Inspector Aurel Dunmore has come to close her post house. The road shuts behind his coach, and until spring he lives under her roof.</p>
+        <p class="tropes">Cozy fantasy · Found family · Snowed in · Slow burn · Closed door · HEA</p>
+        <div class="buy">
+          <a class="main" href="https://www.amazon.com/dp/B0HSCSHLDX">Buy on Kindle</a>
+          <a href="https://www.amazon.com/dp/B0HSHJ1WXK">Paperback</a>
+          <a href="https://www.amazon.com/dp/B0HTYX1ZXX">Hardcover</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="book">
+      <img src="candle.jpg" alt="Cover of A Candle for the Longest Night" loading="lazy">
+      <div>
+        <p class="series">A Kestrel Pass Novella</p>
+        <h2 class="serif">A Candle for the Longest Night</h2>
+        <p class="hook">Nine years ago, he left a month before their wedding. Now he's snowed in above her shop until spring.</p>
+        <p>Tilly Brask makes the candles for Kestrel Pass. Hal Corrin is home for his sister's Longest Night wedding, and the only empty bed in the village is the one over Tilly's shop. Set the winter before <i>The Winter Post</i>: read it first, or read it after.</p>
+        <p class="tropes">Second chance · Snowed in · Winter wedding · Cozy fantasy · Closed door · HEA</p>
+        <div class="buy">
+          <a class="main" href="https://www.amazon.com/dp/B0HSP6GMZJ">Buy on Kindle</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="book">
+      <img src="tide.jpg" alt="Cover of What the Tide Returns" loading="lazy">
+      <div>
+        <p class="series">Calloway Cove</p>
+        <h2 class="serif">What the Tide Returns</h2>
+        <p class="hook">Eleven months of lies. Seventy days to tell the truth.</p>
+        <p>Nora left Calloway Cove, Maine, and the husband who lied to her. Now a failing lighthouse restoration with both their names on it brings her back: seventy days in a crumbling keeper's house with the one man she swore she'd never trust again.</p>
+        <p class="tropes">Second chance marriage · Small-town Maine · Slow burn · No cheating · HEA</p>
+        <div class="buy">
+          <a class="main" href="https://www.amazon.com/dp/B0HRXNDWM3">Buy on Kindle</a>
+          <a href="https://www.amazon.com/dp/B0HRXH1NZ6">Paperback</a>
+          <a href="https://www.amazon.com/dp/B0HTZ1GHN1">Hardcover</a>
+        </div>
+      </div>
+    </article>
+
+    <nav class="follow">
+      <a href="https://www.youtube.com/@LettersFromClara">YouTube</a>
+      <a href="https://www.pinterest.com/claralindenbooks/">Pinterest</a>
+    </nav>
+
+    <footer>
+      © 2026 Clara Linden · <a href="privacy.html">Privacy</a>
+    </footer>
+  </main>
+</body>
+</html>
